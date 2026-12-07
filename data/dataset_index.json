@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.0",
+  "datasets": [
+    {
+      "path": "uav_formal_train.npz",
+      "metadata": "uav_formal_train.json",
+      "sha256": "52d0df890c89b078ddd7f8b63195c5030566a19d19f94123254ea8e93e2f12c1",
+      "platform": "uav",
+      "split": "train",
+      "episodes": 1,
+      "samples": 618,
+      "decision_steps": 5,
+      "dt_s": 0.02,
+      "imu_channels": [
+        "specific_force_x_mps2",
+        "specific_force_y_mps2",
+        "specific_force_z_mps2",
+        "angular_rate_x_radps",
+        "angular_rate_y_radps",
+        "angular_rate_z_radps"
+      ],
+      "truth_channels": [
+        "position_x_m",
+        "position_y_m",
+        "position_z_m",
+        "velocity_x_mps",
+        "velocity_y_mps",
+        "velocity_z_mps",
+        "quaternion_w",
+        "quaternion_x",
+        "quaternion_y",
+        "quaternion_z",
+        "yaw_rad"
+      ],
+      "imu_decimal_places": 6
+    },
+    {
+      "path": "uav_formal_validation.npz",
+      "metadata": "uav_formal_validation.json",
+      "sha256": "256314b3254c3d0949e2ab531de2ca3a0cbaf1c8e60f36cc0697874a66de86b7",
+      "platform": "uav",
+      "split": "validation",
+      "episodes": 1,
+      "samples": 610,
+      "decision_steps": 5,
+      "dt_s": 0.02,
+      "imu_channels": [
+        "specific_force_x_mps2",
+        "specific_force_y_mps2",
+        "specific_force_z_mps2",
+        "angular_rate_x_radps",
+        "angular_rate_y_radps",
+        "angular_rate_z_radps"
+      ],
+      "truth_channels": [
+        "position_x_m",
+        "position_y_m",
+        "position_z_m",
+        "velocity_x_mps",
+        "velocity_y_mps",
+        "velocity_z_mps",
+        "quaternion_w",
+        "quaternion_x",
+        "quaternion_y",
+        "quaternion_z",
+        "yaw_rad"
+      ],
+      "imu_decimal_places": 6
+    },
+    {
+      "path": "ugv_formal_train.npz",
+      "metadata": "ugv_formal_train.json",
+      "sha256": "082d92598de3025c456943243720f1c72c860bf282d5070117f28d05af664819",
+      "platform": "ugv",
+      "split": "train",
+      "episodes": 1,
+      "samples": 948,
+      "decision_steps": 5,
+      "dt_s": 0.02,
+      "imu_channels": [
+        "specific_force_x_mps2",
+        "specific_force_y_mps2",
+        "specific_force_z_mps2",
+        "angular_rate_x_radps",
+        "angular_rate_y_radps",
+        "angular_rate_z_radps"
+      ],
+      "truth_channels": [
+        "position_x_m",
+        "position_y_m",
+        "velocity_x_mps",
+        "velocity_y_mps",
+        "yaw_rad",
+        "yaw_rate_radps"
+      ],
+      "imu_decimal_places": 6
+    },
+    {
+      "path": "ugv_formal_validation.npz",
+      "metadata": "ugv_formal_validation.json",
+      "sha256": "89b34bb2e5353d0acb8e9344171638012444b9fec0bd6a7a3d683cc1330b5a55",
+      "platform": "ugv",
+      "split": "validation",
+      "episodes": 1,
+      "samples": 939,
+      "decision_steps": 5,
+      "dt_s": 0.02,
+      "imu_channels": [
+        "specific_force_x_mps2",
+        "specific_force_y_mps2",
+        "specific_force_z_mps2",
+        "angular_rate_x_radps",
+        "angular_rate_y_radps",
+        "angular_rate_z_radps"
+      ],
+      "truth_channels": [
+        "position_x_m",
+        "position_y_m",
+        "velocity_x_mps",
+        "velocity_y_mps",
+        "yaw_rad",
+        "yaw_rate_radps"
+      ],
+      "imu_decimal_places": 6
+    }
+  ]
+}

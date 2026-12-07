@@ -1,0 +1,25 @@
+{
+  "platform": "ugv",
+  "split": "validation",
+  "episodes": 1,
+  "samples": 939,
+  "decision_steps": 5,
+  "dt_s": 0.02,
+  "imu_channels": [
+    "specific_force_x_mps2",
+    "specific_force_y_mps2",
+    "specific_force_z_mps2",
+    "angular_rate_x_radps",
+    "angular_rate_y_radps",
+    "angular_rate_z_radps"
+  ],
+  "truth_channels": [
+    "position_x_m",
+    "position_y_m",
+    "velocity_x_mps",
+    "velocity_y_mps",
+    "yaw_rad",
+    "yaw_rate_radps"
+  ],
+  "imu_decimal_places": 6
+}

@@ -1,0 +1,3 @@
+
+
+BELIEF_DIM = 18

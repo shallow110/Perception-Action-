@@ -1,0 +1,30 @@
+{
+  "platform": "uav",
+  "split": "train",
+  "episodes": 1,
+  "samples": 618,
+  "decision_steps": 5,
+  "dt_s": 0.02,
+  "imu_channels": [
+    "specific_force_x_mps2",
+    "specific_force_y_mps2",
+    "specific_force_z_mps2",
+    "angular_rate_x_radps",
+    "angular_rate_y_radps",
+    "angular_rate_z_radps"
+  ],
+  "truth_channels": [
+    "position_x_m",
+    "position_y_m",
+    "position_z_m",
+    "velocity_x_mps",
+    "velocity_y_mps",
+    "velocity_z_mps",
+    "quaternion_w",
+    "quaternion_x",
+    "quaternion_y",
+    "quaternion_z",
+    "yaw_rad"
+  ],
+  "imu_decimal_places": 6
+}
